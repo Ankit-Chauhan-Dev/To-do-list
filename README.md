@@ -26,4 +26,24 @@ All you need is a modern web browser (Chrome, Firefox, Safari, Edge).
 ### Installation
 1. Clone the repository:
    ```sh
-   git clone 
+   git clone https://ankit-chauhan-dev.github.io/To-do-list/
+
+2. Navigate to the project directory:
+   cd To-do-list
+
+3. Open index.html in your browser to view the application.
+
+📂 Project Structure
+
+   To-do-list/
+├── index.html      # Main HTML file
+├── style.css       # Stylesheet for the UI
+└── script.js       # JavaScript logic
+
+👨‍💻 Author
+Ankit Chauhan
+
+* GitHub: @Ankit-Chauhan-Dev
+
+📄 License
+This project is open-source and available under the MIT License.
