@@ -3,7 +3,7 @@
 A clean, minimal, and interactive To-Do List web application built to manage daily tasks efficiently. This project focuses on core DOM manipulation and modern UI design principles.
 
 ## 🚀 Live Demo
-[View Live Project](#) 
+[https://ankit-chauhan-dev.github.io/To-do-list/]
 
 ## ✨ Features
 * **Create Tasks:** Easily add new assignments or tasks to your list.
@@ -26,7 +26,7 @@ All you need is a modern web browser (Chrome, Firefox, Safari, Edge).
 ### Installation
 1. Clone the repository:
    ```sh
-   git clone https://ankit-chauhan-dev.github.io/To-do-list/
+   git clone [https://github.com/Ankit-Chauhan-Dev/To-do-list.git](https://github.com/Ankit-Chauhan-Dev/To-do-list.git) https://ankit-chauhan-dev.github.io/To-do-list/
 
 2. Navigate to the project directory:
    cd To-do-list
